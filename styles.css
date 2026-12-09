@@ -58,6 +58,8 @@ section{position:relative}
 .nav .btn{padding:12px 20px;font-size:14.5px}
 .hdr.solid{position:fixed;top:0;background:rgba(255,248,236,.9);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);box-shadow:0 10px 30px -20px rgba(43,24,10,.5);padding:8px 0;animation:drop .4s ease}
 .hdr.solid .brand{width:190px}
+ .hdr.solid .brand{width:140px}
+ .hdr.solid{padding:6px 0}
 .hdr.solid .brand .logo-light{display:none}.hdr.solid .brand .logo-dark{display:block}
 .hdr.solid .nav a:not(.btn){color:var(--ink)}
 @keyframes drop{from{transform:translateY(-100%)}to{transform:none}}
@@ -301,6 +303,8 @@ section{position:relative}
  body{font-size:16.5px;padding-bottom:76px}
  .wrap{width:calc(100% - 40px)}
  .brand{width:190px}
+ .hdr.solid .brand{width:140px}
+ .hdr.solid{padding:6px 0}
  .hdr{padding:12px 0}
  .hero{align-items:flex-end}
  .hero-media img{object-position:30% 50%}
