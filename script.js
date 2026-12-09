@@ -38,9 +38,9 @@
   if(intro && !d.documentElement.classList.contains('no-intro')){
     try{sessionStorage.setItem('rrIntro',1)}catch(e){}
     d.body.style.overflow='hidden';
-    setTimeout(function(){intro.classList.add('reveal')},1300);
-    setTimeout(function(){intro.classList.add('done');d.body.style.overflow=''},2150);
-    setTimeout(function(){intro.remove()},2900);
+    setTimeout(function(){intro.classList.add('reveal')},560);
+    setTimeout(function(){intro.classList.add('done');d.body.style.overflow=''},740);
+    setTimeout(function(){intro.remove()},1050);
   } else if(intro){intro.remove()}
 
   /* scroll progress + hero depth parallax */
